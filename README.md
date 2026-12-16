@@ -9,7 +9,7 @@ A passionate Designer, Web developer and Cyber Security enthusiast from India
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,java,python,c,cpp,html,css," />
+    <img src="https://skillicons.dev/icons?i=js,ts,java,python,c,cpp,html,css,react,next.svelte" />
   </a>
 </p>
 
