@@ -1,6 +1,7 @@
 <div align="center">
   <h1>Hi 👋, I'm AJAY VARMA</h1>
-  <p>Designer & Software Developer from Pala, India, building random ideas with code, design, and security.</p>
+  <h3>A passionate Software Engineer with Design Taste from Pala, India,<br/> building random ideas with code, design, and security.</h3>
+  <p>Software Engineer | UX Designer | Cyber Security Enthusiast</p>
 </div>
 
 <p align="center">
